@@ -1,15 +1,15 @@
 # MacChargeSentinel
 
-A lightweight macOS battery guardian utility built with Python and PyQt6 that monitors battery levels, shows warnings, and optionally auto-shutdowns your Mac when battery is critically low.
+A lightweight macOS battery guardian utility built with Python that monitors battery levels, shows warnings, and optionally auto-shutdowns your Mac when battery is critically low.
 
 ## Features
 
 - **Real-time Battery Monitoring**: Continuously monitors battery level and charging status
-- **Menu Bar Integration**: Shows battery percentage and status in the macOS menu bar
+- **Command-Line Interface**: Interactive command-line interface for monitoring and configuration
 - **Configurable Thresholds**: Set custom warning and shutdown thresholds
 - **Native Notifications**: Sends macOS native notifications for battery warnings
 - **Auto-Shutdown Protection**: Optional automatic shutdown when battery reaches critical levels
-- **Settings Window**: Easy-to-use PyQt6 interface for configuration
+- **Interactive Settings**: Easy-to-use command-line interface for configuration
 - **Persistent Configuration**: Saves settings in JSON format
 
 ## Installation
@@ -18,7 +18,6 @@ A lightweight macOS battery guardian utility built with Python and PyQt6 that mo
 
 - macOS 10.14 or later
 - Python 3.8 or later
-- PyQt6
 
 ### Setup
 
@@ -70,19 +69,20 @@ python -m src.main
 The application will:
 1. Load configuration from `config.json`
 2. Initialize battery monitoring
-3. Show a battery icon in the menu bar
-4. Begin monitoring battery levels
+3. Show current battery status
+4. Begin monitoring battery levels in the background
 
-### Menu Bar Interface
+### Command-Line Interface
 
-Right-click the battery icon in the menu bar to access:
-- **Battery Status**: Current percentage and charging status
-- **Open Settings**: Launch the configuration window
-- **Quit**: Exit the application
+The application provides an interactive command-line interface with the following commands:
+- **`status`**: Show current battery status and configuration
+- **`settings`**: Open interactive settings menu
+- **`quit`**: Exit the application
+- **Ctrl+C**: Exit the application
 
-### Settings Window
+### Interactive Settings
 
-The settings window provides:
+The interactive settings menu provides:
 - **Current Battery Status**: Live display of battery percentage, status, and time remaining
 - **Warning Threshold**: Set the percentage for battery warnings
 - **Shutdown Threshold**: Set the percentage for shutdown consideration
@@ -102,7 +102,7 @@ The settings window provides:
 MacChargeSentinel/
 ├── src/
 │   ├── main.py            # Application entry point
-│   ├── ui.py              # PyQt6 UI components
+│   ├── ui.py              # Command-line UI components
 │   ├── monitor.py         # Battery monitoring logic
 │   ├── config.py          # Configuration management
 │   ├── notifier.py        # macOS notifications
