@@ -15,9 +15,9 @@ from PyQt6.QtWidgets import (
 from PyQt6.QtCore import QTimer, Qt, pyqtSignal
 from PyQt6.QtGui import QIcon, QAction
 
-from .config import Config
-from .monitor import BatteryMonitor, BatteryStatus
-from .notifier import Notifier
+from config import Config
+from monitor import BatteryMonitor, BatteryStatus
+from notifier import Notifier
 
 
 class SettingsWindow(QMainWindow):

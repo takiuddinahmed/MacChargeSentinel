@@ -9,9 +9,9 @@ import signal
 from PyQt6.QtWidgets import QApplication
 from PyQt6.QtCore import QTimer
 
-from .config import Config
-from .monitor import BatteryMonitor
-from .ui import SystemTray
+from config import Config
+from monitor import BatteryMonitor
+from ui import SystemTray
 
 
 def signal_handler(signum, frame):
