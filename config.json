@@ -1,0 +1,6 @@
+{
+  "warning_threshold": 30,
+  "shutdown_threshold": 15,
+  "enabled": true,
+  "confirm_shutdown": false
+}
